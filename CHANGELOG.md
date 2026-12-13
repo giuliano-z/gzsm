@@ -2,6 +2,10 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Versionado [SemVer](https://semver.org/lang/es/).
 
+## [1.2.0] - 2026-12-13
+### Cambiado
+- `cambiar`: la sección de seguridad del checklist de deploy pasa de 4 a 16 ítems, agrupados en acceso, entradas y navegador, infraestructura, y repo y dependencias. Suma autenticación, hash de contraseñas, cookies, XSS, CSRF, CORS, cabeceras, archivos subidos, HTTPS, límite de peticiones, claves fuera del navegador y pagos confirmados en servidor. Cada ítem se marca "no aplica" en vez de borrarse; secretos y dependencias se recomiendan como chequeo en CI.
+
 ## [1.1.0] - 2026-11-15
 ### Agregado
 - Convención de enlaces entre documentos (metodología, §9): Markdown relativo dentro de los repos, el formato de la base de notas fuera de ellos y backticks para rutas y comandos.
@@ -37,6 +41,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). V
 ### Agregado
 - Primera versión pública: skills `gzsm` y `sesion-proyecto`, marketplace y metodología de referencia.
 
+[1.2.0]: https://github.com/giuliano-z/gzsm/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/giuliano-z/gzsm/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/giuliano-z/gzsm/compare/v0.2.0...v1.0.0
 [0.2.0]: https://github.com/giuliano-z/gzsm/releases/tag/v0.2.0
