@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-1.3.0-informational.svg" alt="Version 1.3.0"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-1.4.0-informational.svg" alt="Version 1.4.0"></a>
   <a href="https://github.com/giuliano-z/gzsm/actions/workflows/validar.yml"><img src="https://github.com/giuliano-z/gzsm/actions/workflows/validar.yml/badge.svg" alt="Skill validation"></a>
   <img src="https://img.shields.io/badge/Claude-plugin-d97757.svg" alt="Claude plugin">
   <img src="https://img.shields.io/badge/skills-espa%C3%B1ol-yellow.svg" alt="Skills in Spanish">
@@ -73,7 +73,7 @@ In Claude Code, plugin skills carry the plugin prefix (`/mattpocock-skills:grill
 | Skill | What it does | Status |
 |---|---|---|
 | `gzsm` | Entry point: runs the selector and routes to the module | Stable |
-| `sesion-proyecto` | "Open X" reads `estado.md`, issues and commits; "close the session" updates `estado.md`. Never commits | Stable |
+| `sesion-proyecto` | "Open X" reads `estado.md`, issues and commits; "close the session" updates `estado.md`. Never commits to the main branch | Stable |
 | `cambiar` | Change a live system: features, adaptations, preventive work and bugs, with impact analysis and user validation | Stable |
 | `operar` | Routines, incidents (P1–P4, five whys, blameless postmortems), safe production writes, adoption and shutdown | Stable |
 | `construir` | New system: constitution, numbered EARS specs, runbook before production | Stable |
@@ -138,7 +138,7 @@ Add the GZSM block from [`claude-md.md`](plugins/gzsm/skills/construir/assets/cl
 | [Evals](plugins/gzsm/skills/con-ia/assets/evals.md) · [Agent registry](plugins/gzsm/skills/con-ia/assets/registro-agentes.md) | With AI |
 | [`estado.md`](plugins/gzsm/skills/sesion-proyecto/assets/estado-template.md) | All |
 
-Also included: twelve [working rules for an agent on a production system](plugins/gzsm/skills/cambiar/references/reglas-de-ritmo.md), a [deploy checklist](plugins/gzsm/skills/cambiar/references/checklist-deploy.md) and a [production write protocol](plugins/gzsm/skills/operar/references/escritura-produccion.md). The full methodology is in [`metodologia.md`](plugins/gzsm/skills/gzsm/references/metodologia.md).
+Also included: twelve [working rules for an agent on a production system](plugins/gzsm/skills/cambiar/references/reglas-de-ritmo.md), the [tanda](plugins/gzsm/skills/cambiar/references/tanda.md), a way to do one small change in a single run, a [deploy checklist](plugins/gzsm/skills/cambiar/references/checklist-deploy.md) and a [production write protocol](plugins/gzsm/skills/operar/references/escritura-produccion.md). The full methodology is in [`metodologia.md`](plugins/gzsm/skills/gzsm/references/metodologia.md).
 
 ## Guardrails
 

@@ -40,6 +40,6 @@ Si `estado.md` no coincide con los commits o los issues, avisar: puede estar des
    - Preguntar si en la sesión se resolvió algo que puede volver a aparecer en otro proyecto. Si sí, proponer una nota de solución nueva o sumar este proyecto a una que ya existe, y enlazarla desde la nota central. La nota lleva el nombre del problema, no del proyecto, y dice qué pasó, cómo se resolvió, cuándo no sirve y dónde pasó, con enlace a la fuente (ADR, postmortem, nota de la sesión). Se crea solo con confirmación.
 4. Proponer los issues a crear o cerrar, y crearlos solo con confirmación.
 5. Si hubo una decisión de peso, un cambio sobre un sistema vivo o deuda nueva, ofrecer el ADR, el registro de cambio o la entrada de deuda.
-6. No hacer commit, push ni merge al cerrar. Mostrar el diff de `estado.md` (y de las notas tocadas) y un mensaje de commit propuesto: el commit lo hace la persona.
+6. Mostrar el diff de `estado.md` (y de las notas tocadas). Si la sesión trabajó en una rama propia, sumarlo a esa rama con su commit. Si está en la rama principal, o si en el repo los commits los hace una persona, dejar el mensaje de commit propuesto. Nunca mergear ni pushear a la rama principal.
 
 Sin acceso de escritura al proyecto (por ejemplo, en un chat sin carpeta conectada), devolver el `estado.md` completo y las líneas para el índice de sesiones, listos para pegar, e indicar dónde va cada cosa.
