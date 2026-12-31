@@ -20,7 +20,7 @@ GZSM no inventa la mayoría de sus piezas: las toma de prácticas conocidas y la
 | Cinco porqués | Sakichi Toyoda, sistema de producción de Toyota | Buscar la causa raíz antes de arreglar | Operar (incidentes) |
 | [Cultura de postmortems](https://sre.google/sre-book/postmortem-culture/) (*Site Reliability Engineering*, 2016) | Google | Postmortem sin culpas, con acciones de prevención | Operar |
 | Niveles de severidad de incidentes | Práctica común de la industria, inspirada en la matriz de impacto y urgencia de ITIL | Triage P1 a P4 antes de actuar | Operar |
-| [OWASP Top 10](https://owasp.org/www-project-top-ten/) | OWASP | Checklist de seguridad antes de cada deploy, agrupado por acceso, entradas, infraestructura y repo | Cambiar, Construir |
+| [OWASP Top 10](https://owasp.org/www-project-top-ten/) | OWASP | Prioridades de la lista de seguridad y del checklist de deploy | Seguridad, Cambiar, Construir |
 | [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) | Olivier Lacan | Formato del CHANGELOG | Cambiar |
 | [Semantic Versioning](https://semver.org/lang/es/) | Tom Preston-Werner | Qué número sube en cada tipo de cambio | Cambiar |
 | [Agent Skills](https://agentskills.io) | Especificación abierta | El formato de las skills de este plugin | Todo el plugin |

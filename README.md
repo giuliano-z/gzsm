@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-1.0.0-informational.svg" alt="Version 1.0.0"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-1.3.0-informational.svg" alt="Version 1.3.0"></a>
   <a href="https://github.com/giuliano-z/gzsm/actions/workflows/validar.yml"><img src="https://github.com/giuliano-z/gzsm/actions/workflows/validar.yml/badge.svg" alt="Skill validation"></a>
   <img src="https://img.shields.io/badge/Claude-plugin-d97757.svg" alt="Claude plugin">
   <img src="https://img.shields.io/badge/skills-espa%C3%B1ol-yellow.svg" alt="Skills in Spanish">
@@ -23,13 +23,13 @@
 
 Most AI coding workflows apply one heavy process to everything: a typo fix gets the same ceremony as a new product. GZSM does the opposite. A **four-question selector** decides what kind of work you are facing, and each kind gets its own route through **seven stations**, with the checklists, templates and agent skills that route needs.
 
-It ships as a Claude plugin with **11 skills**. It works in claude.ai, the Claude desktop app and Claude Code, and it is built to sit on top of [Matt Pocock's agent skills](https://github.com/mattpocock/skills), which do the hands-on engineering inside each station.
+It ships as a Claude plugin with **12 skills**. It works in claude.ai, the Claude desktop app and Claude Code, and it is built to sit on top of [Matt Pocock's agent skills](https://github.com/mattpocock/skills), which do the hands-on engineering inside each station.
 
 > **Language.** The skills and templates are written in Spanish. This README is the English entry point; the full docs are in [README.es.md](README.es.md).
 
 ## Why
 
-GZSM came out of maintaining a Django ERP in production, alone, with an AI coding agent. Writing code was never the hard part. These were:
+GZSM came out of maintaining production software with an AI coding agent. Writing code was never the hard part. These were:
 
 1. **Scattered context.** Repos, notes, chats and memory, and no single place that knew the whole picture.
 2. **Processes built for building, not for running.** Recurring maintenance is not a change, it is a routine, and classic lifecycles do not capture it.
@@ -77,6 +77,7 @@ In Claude Code, plugin skills carry the plugin prefix (`/mattpocock-skills:grill
 | `cambiar` | Change a live system: features, adaptations, preventive work and bugs, with impact analysis and user validation | Stable |
 | `operar` | Routines, incidents (P1–P4, five whys, blameless postmortems), safe production writes, adoption and shutdown | Stable |
 | `construir` | New system: constitution, numbered EARS specs, runbook before production | Stable |
+| `seguridad` | Security checklist in blocks, picked by project type; Build and Change use it before a deploy | Beta |
 | `colaborar` | Layer for teams: owners, PRs, where decisions live, what the agent may do | Stable |
 | `validar` | Written hypotheses, the cheapest real test, a written decision | Beta |
 | `orbit` | Nine axes to assess a product idea, with a Latin American lens | Beta |
@@ -165,7 +166,7 @@ This replaces any existing pre-commit hook. To run both scripts, call them one a
 3. Anything mechanical is enforced by a check, not by a written rule.
 4. Validate before you build.
 5. One tool per job.
-6. Nothing changes the methodology without evidence from two projects or two modules.
+6. Nothing changes the methodology without evidence from two projects or two modules, or explicit validation by the maintainer.
 7. Every decision carries its change signal: the condition that forces a review.
 
 ## Foundations

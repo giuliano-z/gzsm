@@ -49,14 +49,14 @@ Obligatorio en P1 y P2, dentro de las 24 horas, con `assets/postmortem.md` (`doc
 
 ### Ejemplo de cinco porqués
 ```
-Síntoma: el stock de un producto quedó negativo después de una venta.
-¿Por qué? La venta se procesó sin stock suficiente.
-¿Por qué? La validación y el descuento no son atómicos.
-¿Por qué? Son dos operaciones separadas.
-¿Por qué? Se hizo así en el MVP por velocidad, sin pensar en concurrencia.
-¿Por qué? No había un requisito de integridad transaccional.
-Causa raíz: falta de transacción atómica en la venta.
-Prevención: requisito escrito + test de concurrencia.
+Síntoma: los usuarios dejaron de recibir los correos de aviso.
+¿Por qué? El proceso que los envía estaba detenido.
+¿Por qué? Se quedó sin espacio en disco.
+¿Por qué? Los registros crecieron sin límite.
+¿Por qué? Nadie configuró la rotación al instalarlo.
+¿Por qué? El checklist de alta del servidor no la pedía.
+Causa raíz: el alta de un servidor no incluye rotación de registros.
+Prevención: ítem en el checklist + alerta de espacio en disco.
 ```
 
 ## Escritura en producción

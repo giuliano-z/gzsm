@@ -10,32 +10,23 @@
 - [ ] CHANGELOG y versión actualizados
 - [ ] Plan de vuelta atrás escrito en el CHANGE
 
-## Seguridad (basado en OWASP)
-Revisar lo que el cambio toca. Un ítem que no aplica se marca "no aplica", no se borra. En la primera salida de un sistema nuevo se revisa entero.
+## Seguridad
+Se usa la lista de `gzsm:seguridad`. En la primera salida de un sistema se revisa entera; en un cambio, solo los bloques que toca.
 
-**Acceso**
-- [ ] Autenticación del lado del servidor en toda ruta o endpoint nuevo que no sea público
-- [ ] Los permisos nuevos se verificaron con un usuario sin permisos
-- [ ] Contraseñas guardadas con hash lento (bcrypt, scrypt o Argon2), nunca en texto ni con un hash rápido
-- [ ] Cookies de sesión con `HttpOnly`, `Secure` y `SameSite`
+| Si el cambio toca | Bloques |
+|---|---|
+| Login, sesiones o contraseñas | IDE, y WEB si es web |
+| Una ruta, un permiso o un rol | PER, API |
+| Formularios, archivos subidos o webhooks | ENT, y AUT si es una automatización |
+| Datos personales | DAT |
+| Dependencias, CI o la imagen | DEP |
+| Hosting, dominio, base o variables | INF, SEC |
+| Cobros | PAG |
+| Prompts, herramientas o modelo | IA |
 
-**Entradas y navegador**
-- [ ] Toda entrada nueva está validada del lado del servidor; lo del navegador es solo comodidad
-- [ ] Salida escapada para evitar XSS; nada de HTML armado con datos del usuario sin sanitizar
-- [ ] Protección CSRF en formularios y acciones que cambian datos (si hay sesión por cookie)
-- [ ] CORS limitado a los orígenes propios; nunca `*` con credenciales
-- [ ] Cabeceras de seguridad: `Content-Security-Policy`, `Strict-Transport-Security`, `X-Content-Type-Options`
-- [ ] Archivos subidos: tipo y tamaño validados en servidor, nombre regenerado y guardados fuera de la carpeta pública
-
-**Infraestructura**
-- [ ] Solo HTTPS; HTTP redirige
-- [ ] Límite de peticiones en login, registro, recuperación de contraseña y endpoints caros
-- [ ] Ninguna clave privada en el navegador: solo las públicas por diseño
-- [ ] Pagos confirmados del lado del servidor (webhook firmado del proveedor), nunca por lo que diga el navegador
-
-**Repo y dependencias** (mejor como chequeo automático en CI que como renglón)
-- [ ] Ningún secreto en el repo, en el historial ni en los logs
-- [ ] Dependencias nuevas sin vulnerabilidades conocidas
+- [ ] Bloques revisados: ninguno con “Falta” sin arreglo o excepción escrita
+- [ ] Ningún secreto en el repo, en el historial ni en los logs (SEC-1)
+- [ ] Dependencias sin vulnerabilidades conocidas críticas o altas (DEP-3)
 
 ## Después
 - [ ] Monitoreo activo de logs y errores durante 30 minutos

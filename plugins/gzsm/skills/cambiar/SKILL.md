@@ -49,12 +49,12 @@ Clasificar la variante y abrir el registro del cambio con `assets/change.md` (`d
 
 ### E4 Revisar
 - `/code-review` desde la rama base: estándares del repo y spec.
-- Checklist de deploy: `references/checklist-deploy.md`.
+- Checklist de deploy: `references/checklist-deploy.md`. La parte de seguridad usa los bloques de `gzsm:seguridad` que el cambio toca.
 - CHANGELOG y versión actualizados **antes** del push.
 
 ### E5 Entregar
 - Deploy y monitoreo activo después.
-- **Validación con el usuario.** Quien pidió el cambio lo prueba sobre el flujo real, requisito por requisito, con el checklist de E2, y el resultado se registra en el CHANGE. Si no hay staging, se valida en producción con ese checklist: un staging con datos sintéticos suele no detectar los defectos que aparecen con datos reales. Si el cambio toca hardware (impresoras, lectores), la prueba incluye el hardware real.
+- **Validación con el usuario.** Quien pidió el cambio lo prueba sobre el flujo real, requisito por requisito, con el checklist de E2, y el resultado se registra en el CHANGE. Si no hay staging, se valida en producción con ese checklist: un staging con datos sintéticos suele no detectar los defectos que aparecen con datos reales. Si el cambio toca hardware, la prueba incluye el hardware real.
 - Si el usuario dice que no: anotar la brecha concreta y volver a E2. No improvisar en el momento.
 
 ### E6 Cerrar

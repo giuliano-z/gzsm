@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| Variante | Funcionalidad / Preventivo / Bug |
+| Variante | Funcionalidad / Adaptación / Preventivo / Bug |
 | Fecha | AAAA-MM-DD |
 | Sistema y versión actual | [nombre] vX.Y.Z |
 | Pedido por | [persona o rol] |

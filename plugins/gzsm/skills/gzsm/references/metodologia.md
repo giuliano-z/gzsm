@@ -1,6 +1,6 @@
 # GZSM — metodología por escenario
 
-**Versión 1.0 · Giuliano Zulatto**
+**Giuliano Zulatto** · la versión es la del plugin (ver `CHANGELOG.md` del repo)
 
 GZSM gobierna el ciclo de vida de un sistema de software o de un servicio tecnológico: qué tipo de trabajo es cada cosa, qué tiene que quedar escrito, cuándo se cierra y cómo se mantiene vivo lo que ya está en producción.
 
@@ -113,6 +113,7 @@ flowchart LR
 | `implementar` | Alta de un cliente en un producto replicable | Beta |
 | `cambiar` | Funcionalidad, preventivo y bug sobre algo vivo | Estable |
 | `operar` | Rutinas, incidentes, escritura en producción, adopción y baja | Estable |
+| `seguridad` | Lista de seguridad por bloques, según el tipo de proyecto | Beta |
 | `colaborar` | Capa para trabajo con más de una persona | Estable |
 | `con-ia` | Capa para sistemas con un LLM adentro | Beta |
 
@@ -173,6 +174,7 @@ Cada pregunta tiene un solo lugar donde se responde.
 | ¿Cómo se mantiene vivo? | `docs/runbook.md` y el calendario de mantenimiento |
 | ¿Qué reglas sigue el agente? | `CLAUDE.md` del repo, corto y con punteros |
 | ¿Desde dónde se llega a todo? | Nota central del proyecto, si hay base de notas personal |
+| ¿Ya lo resolvimos en otro proyecto? | Notas de solución, si hay base de notas personal |
 
 Cada issue está en Activa, Esperando a alguien, Algún día o Hecha, y tiene dueño. "Esperando a alguien" dice a quién.
 
@@ -194,14 +196,15 @@ Si además del repo se usa una base de notas personal (por ejemplo, un vault de 
 - **Un solo `estado.md`.** Con repo, en `docs/`; sin repo, en la carpeta del proyecto en la base. Nunca en los dos.
 - **Índice de sesiones.** Las notas de trabajo de cada sesión no se reescriben; el cierre agrega una línea por nota nueva al índice del proyecto.
 - Toda nota nueva de un proyecto enlaza, como mínimo, a su nota central.
+- **Notas de solución.** La nota central es el mapa de un proyecto, pero no conecta un proyecto con otro. Un problema resuelto que puede volver a aparecer en otro proyecto lleva una nota propia, con el nombre del problema y no del proyecto: qué pasó, cómo se resolvió, cuándo no sirve y dónde pasó, con enlace a la fuente. Viven juntas, con un índice, y la nota central de cada proyecto enlaza las que le tocan. Los documentos versionados no se editan: el enlace sale de la nota de solución.
 - **Proyecto compartido:** nada que el otro necesite queda solo en la base personal (capa Colaborar).
 - **Alta:** Construir crea la nota central y su fila en el índice general de la base. En Implementar, lo del cliente vive en `docs/clientes/` del repo del producto y la nota central del producto enlaza ahí; el cliente no lleva nota central propia.
 
 ## 10. Sesiones: abrir y cerrar
 
-**Abrir:** "abrí X". Claude lee la nota central (si hay base de notas), `estado.md`, los issues abiertos y los últimos commits, y propone qué hacer hoy.
+**Abrir:** "abrí X". Claude lee la nota central (si hay base de notas), `estado.md`, los issues abiertos y los últimos commits, busca en las notas de solución si el problema de hoy ya se resolvió en otro proyecto, y propone qué hacer hoy.
 
-**Cerrar:** "cerrá la sesión". Claude actualiza `estado.md` (última sesión, decisiones, próximo paso), propone issues y registra lo que haya cambiado (cambio, ADR, deuda). Con base de notas, suma las notas nuevas al índice de sesiones y verifica que enlacen a la nota central. Regla fija, sin excepción.
+**Cerrar:** "cerrá la sesión". Claude actualiza `estado.md` (última sesión, decisiones, próximo paso), propone issues y registra lo que haya cambiado (cambio, ADR, deuda). Con base de notas, suma las notas nuevas al índice de sesiones, verifica que enlacen a la nota central y pregunta si se resolvió algo que pueda volver a aparecer en otro proyecto (nota de solución). Regla fija, sin excepción.
 
 **Red de seguridad sugerida:** un pre-commit que rechaza el commit si cambió código y no cambió `estado.md`, y una tarea programada que compara los commits del día con cada `estado.md` y avisa cuál quedó viejo.
 
@@ -233,4 +236,4 @@ Tres enganches con las skills de Matt Pocock, escritos en el `CLAUDE.md` de cada
 
 ## 13. Cómo cambia la metodología
 
-Un cambio entra a GZSM cuando el mismo patrón aparece en dos proyectos **o** en dos módulos distintos. Las fricciones se registran antes de cambiar nada.
+Un cambio entra a GZSM cuando el mismo patrón aparece en dos proyectos **o** en dos módulos distintos, **o** cuando quien la mantiene lo valida de forma explícita. Las fricciones se registran antes de cambiar nada.

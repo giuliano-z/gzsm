@@ -19,6 +19,8 @@ Hacer estas preguntas en orden. Si el usuario ya dio la respuesta, no repetirla.
 3. Si la hay: ¿se sabe cómo construirlo? No → **EXPLORAR** (`gzsm:explorar`) · Sí → **CONSTRUIR** (`gzsm:construir`)
 4. ¿Trabaja alguien más? → capa **COLABORAR** (`gzsm:colaborar`). ¿El sistema tiene un LLM adentro? → capa **CON IA** (`gzsm:con-ia`).
 
+Para revisar la seguridad o lo que le falta a un proyecto antes de salir: `gzsm:seguridad`, en cualquier módulo.
+
 Si una respuesta es "no sé", elegir el módulo más barato que la conteste (Validar o Explorar), nunca Construir.
 
 Una pregunta comercial (precio, mercado, modelo de cobro) va a Validar aunque el producto ya exista.

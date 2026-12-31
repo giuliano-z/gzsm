@@ -2,6 +2,21 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Versionado [SemVer](https://semver.org/lang/es/).
 
+## [1.3.0] - 2026-12-31
+### Agregado
+- Skill `seguridad`: lista de base y seguridad de 204 ítems con ID, en bloques generales y por tipo de proyecto (web, API, móvil, escritorio, automatización, IA, cobros, repo público). Define tres niveles de riesgo, dice quién comprueba cada ítem, revisa en solo lectura y entrega los hallazgos por urgencia. Acepta excepciones con motivo y fecha.
+- Notas de solución (metodología, §9): un problema resuelto que puede volver a aparecer en otro proyecto lleva una nota propia, con el nombre del problema, enlazada desde la nota central de cada proyecto que lo tuvo.
+
+### Cambiado
+- `cambiar`: los 16 ítems de seguridad del checklist de deploy pasan a la skill `seguridad`; el checklist indica qué bloques revisar según lo que toca el cambio. Para contraseñas en sistemas nuevos se pide Argon2id o scrypt; bcrypt queda para los heredados.
+- `construir` pide la lista completa antes de la primera salida y `con-ia` suma el bloque de IA.
+- `sesion-proyecto`: al abrir busca en las notas de solución si el problema de hoy ya se resolvió en otro proyecto; al cerrar pregunta si se resolvió algo reutilizable y propone la nota.
+- README, `operar`, `explorar`, `cambiar` y `colaborar`: ejemplos y textos reemplazados por versiones genéricas.
+- La regla para cambiar la metodología incluye la validación explícita de quien la mantiene.
+
+### Corregido
+- Versión en los README, variante de adaptación en la plantilla de CHANGE y enlaces de comparación de este archivo.
+
 ## [1.2.0] - 2026-12-13
 ### Cambiado
 - `cambiar`: la sección de seguridad del checklist de deploy pasa de 4 a 16 ítems, agrupados en acceso, entradas y navegador, infraestructura, y repo y dependencias. Suma autenticación, hash de contraseñas, cookies, XSS, CSRF, CORS, cabeceras, archivos subidos, HTTPS, límite de peticiones, claves fuera del navegador y pagos confirmados en servidor. Cada ítem se marca "no aplica" en vez de borrarse; secretos y dependencias se recomiendan como chequeo en CI.
@@ -41,7 +56,8 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). V
 ### Agregado
 - Primera versión pública: skills `gzsm` y `sesion-proyecto`, marketplace y metodología de referencia.
 
-[1.2.0]: https://github.com/giuliano-z/gzsm/compare/v1.1.0...v1.2.0
-[1.1.0]: https://github.com/giuliano-z/gzsm/compare/v1.0.0...v1.1.0
+[1.3.0]: https://github.com/giuliano-z/gzsm/compare/77aad61...v1.3.0
+[1.2.0]: https://github.com/giuliano-z/gzsm/compare/5bd3fe6...77aad61
+[1.1.0]: https://github.com/giuliano-z/gzsm/compare/v1.0.0...5bd3fe6
 [1.0.0]: https://github.com/giuliano-z/gzsm/compare/v0.2.0...v1.0.0
 [0.2.0]: https://github.com/giuliano-z/gzsm/releases/tag/v0.2.0

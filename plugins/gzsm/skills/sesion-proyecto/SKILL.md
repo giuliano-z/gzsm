@@ -12,9 +12,10 @@ Si el proyecto tiene **nota central** en una base de notas personal (por ejemplo
 ## Abrir
 
 1. *Con base de notas:* leer primero la nota central. De ahí salen el `estado.md`, el índice de sesiones y el resto de los documentos.
-2. Encontrar el `estado.md` del proyecto: `docs/estado.md` del repo, el de la carpeta conectada o el que esté en el conocimiento del proyecto. Si no existe, ofrecer crearlo con `assets/estado-template.md`.
-3. Leer los issues abiertos (conector de GitHub o `gh issue list`) y los últimos commits (`git log --oneline -10`, solo lectura).
-4. Responder en cinco líneas como máximo:
+2. *Con base de notas:* si lo que hay para hoy es un problema que pudo aparecer en otro proyecto (deploy, backups, permisos, historial de git, evals, una integración), buscarlo primero en las notas de solución. Si hay una que aplica, nombrarla en la propuesta para hoy.
+3. Encontrar el `estado.md` del proyecto: `docs/estado.md` del repo, el de la carpeta conectada o el que esté en el conocimiento del proyecto. Si no existe, ofrecer crearlo con `assets/estado-template.md`.
+4. Leer los issues abiertos (conector de GitHub o `gh issue list`) y los últimos commits (`git log --oneline -10`, solo lectura).
+5. Responder en cinco líneas como máximo:
    - Dónde quedó (de "Última sesión")
    - Módulo y estación GZSM
    - Próximo paso escrito
@@ -36,6 +37,7 @@ Si `estado.md` no coincide con los commits o los issues, avisar: puede estar des
    - Agregar al índice de sesiones del proyecto una línea por cada nota nueva de la sesión: enlace y una frase. El índice solo crece; las notas ya escritas no se reescriben.
    - Verificar que toda nota creada en la sesión enlace a la nota central. Si falta, agregar el enlace.
    - Los documentos nuevos del repo (spec, ADR, CHANGE, postmortem) no enlazan a la nota central, que vive fuera del repo: se suman a la nota central y a `estado.md`.
+   - Preguntar si en la sesión se resolvió algo que puede volver a aparecer en otro proyecto. Si sí, proponer una nota de solución nueva o sumar este proyecto a una que ya existe, y enlazarla desde la nota central. La nota lleva el nombre del problema, no del proyecto, y dice qué pasó, cómo se resolvió, cuándo no sirve y dónde pasó, con enlace a la fuente (ADR, postmortem, nota de la sesión). Se crea solo con confirmación.
 4. Proponer los issues a crear o cerrar, y crearlos solo con confirmación.
 5. Si hubo una decisión de peso, un cambio sobre un sistema vivo o deuda nueva, ofrecer el ADR, el registro de cambio o la entrada de deuda.
 6. No hacer commit, push ni merge al cerrar. Mostrar el diff de `estado.md` (y de las notas tocadas) y un mensaje de commit propuesto: el commit lo hace la persona.

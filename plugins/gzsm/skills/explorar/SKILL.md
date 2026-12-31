@@ -12,7 +12,7 @@ Explorar existe para ir rápido sin que el prototipo se convierta en producción
 ## Recorrido
 
 ### E1 Entender
-Escribir **la pregunta** que el prototipo tiene que contestar: "¿se puede leer un código de barras desde la cámara del celular con menos de un segundo de demora?". Si no hay pregunta, no hay exploración.
+Escribir **la pregunta** que el prototipo tiene que contestar: "¿se puede transcribir un audio de un minuto en menos de cinco segundos?". Si no hay pregunta, no hay exploración.
 
 ### E2 Límites (con `assets/prototipo.md`)
 - Tiempo máximo (horas o días).

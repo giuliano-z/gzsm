@@ -5,7 +5,7 @@ description: Capa Colaborar de GZSM, que se suma a cualquier módulo cuando trab
 
 # Colaborar
 
-> **Estado: estable** en sus reglas de base; la parte de empleados todavía no se usó.
+> **Estado: estable** en sus reglas de base; la parte de empleados es beta.
 
 Con dos personas y dos agentes, el riesgo no es técnico: es que cada uno trabaje con un contexto distinto y las decisiones queden en un chat.
 

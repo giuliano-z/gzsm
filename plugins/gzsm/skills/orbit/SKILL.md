@@ -5,7 +5,7 @@ description: Orbit, marco de nueve ejes de GZSM para evaluar una idea de product
 
 # Orbit: nueve ejes para evaluar una idea
 
-> **Estado: beta.** Marco en uso para evaluar ideas propias; las preguntas de cada eje siguen en revisión.
+> **Estado: beta.** Marco definido y usado en casos puntuales; las preguntas de cada eje siguen en revisión.
 
 Orbit no decide por nadie: ordena la evidencia que falta. Se usa en E1 de `gzsm:validar` y su salida alimenta las hipótesis de E2.
 

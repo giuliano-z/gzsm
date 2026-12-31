@@ -22,6 +22,9 @@ Un sistema con un LLM adentro falla distinto: no da error, da una respuesta plau
 ### Salida estructurada
 Toda herramienta que escribe datos (reservar, cobrar, cancelar) recibe una salida con esquema validado. Si no valida, no se ejecuta.
 
+### Seguridad
+Bloque IA de `gzsm:seguridad`: asumir que el modelo puede ser engañado y limitar el daño fuera del prompt.
+
 ### Operación
 - Métricas propias: costo por conversación, latencia, tasa de derivación a una persona o a un modelo de respaldo.
 - Modelo de respaldo definido en el runbook.

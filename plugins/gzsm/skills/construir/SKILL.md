@@ -36,7 +36,7 @@ Con base de notas personal (por ejemplo, un vault de Obsidian), el día que nace
 5. Dominio separado de la infraestructura: la lógica de negocio no depende del framework ni de la base.
 
 ### E4 Revisar
-`/code-review` por cada rama y el checklist de deploy de `gzsm:cambiar` antes de la primera salida.
+`/code-review` por cada rama y el checklist de deploy de `gzsm:cambiar` antes de la primera salida, con la lista de `gzsm:seguridad` completa.
 
 ### E5 Entregar
 - **Runbook escrito antes de producción** (plantilla en `gzsm:operar`) y calendario de mantenimiento.

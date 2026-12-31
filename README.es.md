@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-MIT-blue.svg" alt="Licencia MIT"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/versi%C3%B3n-1.0.0-informational.svg" alt="Versión 1.0.0"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/versi%C3%B3n-1.3.0-informational.svg" alt="Versión 1.3.0"></a>
   <a href="https://github.com/giuliano-z/gzsm/actions/workflows/validar.yml"><img src="https://github.com/giuliano-z/gzsm/actions/workflows/validar.yml/badge.svg" alt="Validación de skills"></a>
   <img src="https://img.shields.io/badge/Claude-plugin-d97757.svg" alt="Plugin de Claude">
 </p>
@@ -22,11 +22,11 @@
 
 La mayoría de los flujos de trabajo con agentes aplican el mismo proceso a todo: corregir un texto lleva la misma ceremonia que un producto nuevo. GZSM hace lo contrario. Un **selector de cuatro preguntas** decide qué tipo de trabajo es, y cada tipo tiene su propio recorrido por **siete estaciones**, con los checklists, las plantillas y las skills que ese recorrido necesita.
 
-Es un plugin de Claude con **11 skills**. Funciona en claude.ai, en la app de escritorio y en Claude Code, y está pensado para usarse junto con las [skills de Matt Pocock](https://github.com/mattpocock/skills), que hacen el trabajo de ingeniería dentro de cada estación.
+Es un plugin de Claude con **12 skills**. Funciona en claude.ai, en la app de escritorio y en Claude Code, y está pensado para usarse junto con las [skills de Matt Pocock](https://github.com/mattpocock/skills), que hacen el trabajo de ingeniería dentro de cada estación.
 
 ## Por qué existe
 
-GZSM nació manteniendo en solitario un ERP en Django en producción, con un agente de código. Escribir el código nunca fue lo difícil. Lo difícil era esto:
+GZSM nació de mantener software en producción con un agente de código. Escribir el código nunca fue lo difícil. Lo difícil era esto:
 
 1. **Contexto disperso.** Repos, notas, chats y memoria, y ningún lugar que supiera el todo.
 2. **Procesos pensados para construir, no para operar.** El mantenimiento recurrente no es un cambio, es una rutina, y los ciclos clásicos no lo capturan.
@@ -74,6 +74,7 @@ En Claude Code, las skills de un plugin llevan el prefijo del plugin (`/mattpoco
 | `cambiar` | Modificar un sistema vivo: funcionalidad, adaptación, preventivo y bugs, con análisis de impacto y validación con el usuario | Estable |
 | `operar` | Rutinas, incidentes (P1–P4, cinco porqués, postmortem sin culpas), escritura segura en producción, adopción y baja | Estable |
 | `construir` | Sistema nuevo: constitución, specs EARS numeradas, runbook antes de producción | Estable |
+| `seguridad` | Lista de seguridad por bloques, según el tipo de proyecto; la usan Construir y Cambiar antes de desplegar | Beta |
 | `colaborar` | Capa para equipos: dueños, PRs, dónde viven las decisiones, qué puede hacer el agente | Estable |
 | `validar` | Hipótesis escritas, la prueba real más barata, decisión escrita | Beta |
 | `orbit` | Nueve ejes para evaluar una idea, con lente latinoamericana | Beta |
@@ -162,7 +163,7 @@ Esto reemplaza el pre-commit que ya exista. Para usar los dos scripts, llamarlos
 3. Lo mecánico se verifica con un chequeo, no con una regla escrita.
 4. Validar antes de construir.
 5. Una herramienta por trabajo.
-6. Nada cambia la metodología sin evidencia de dos proyectos o dos módulos.
+6. Nada cambia la metodología sin evidencia de dos proyectos o dos módulos, o validación explícita de quien la mantiene.
 7. Toda decisión lleva su señal de cambio: la condición que obliga a revisarla.
 
 ## Fundamentos
