@@ -42,7 +42,8 @@ Clasificar la variante y abrir el registro del cambio con `assets/change.md` (`d
 
 ### E3 Construir
 - Rama propia. Slices de **dos días como máximo** y desplegables solos.
-- `/to-tickets` → `/implement` ticket por ticket, con `/tdd`. `/implement` no commitea: termina con el diff y el mensaje propuesto.
+- `/to-tickets` → `/implement` ticket por ticket, con `/tdd`. Los commits van a la rama, nunca a la principal.
+- Cambio pequeño con el arreglo ya definido: se puede hacer de corrido, con un solo OK. Condiciones y acuerdo en `references/tanda.md`.
 - Con interfaz: `/prototype` o UI UX Pro Max antes de implementar.
 - Migraciones: mostrarlas completas y revisarlas línea por línea. Backup verificado antes de aplicarlas.
 - Reglas de trabajo con el agente: `references/reglas-de-ritmo.md`.

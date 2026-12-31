@@ -41,7 +41,7 @@ GZSM decide **qué** se hace, en qué orden y qué queda escrito. Las skills y l
 | Prototipo descartable | `/prototype` | |
 | Escribir la spec | `/to-spec` | La publica en el gestor de issues; el bloque GZSM del `CLAUDE.md` le suma requisitos EARS y "Comportamiento no deseado" (§12) |
 | Partir en tareas | `/to-tickets` | Publica issues |
-| Implementar | `/implement` → `/tdd` | No commitea (§12) |
+| Implementar | `/implement` → `/tdd` | Commitea en una rama, nunca en la principal (§12) |
 | Bugs difíciles | `/diagnosing-bugs` | |
 | Revisar código | `/code-review` | Dos ejes: estándares del repo y spec |
 | Glosario y ADRs | `domain-modeling` | |
@@ -218,12 +218,13 @@ Si además del repo se usa una base de notas personal (por ejemplo, un vault de 
 
 - E1 y E4 se pueden delegar. E2 Especificar y E6 Cerrar no: son decisiones de una persona.
 - La salida de un subagente se revisa antes de aplicarse.
+- **Tanda:** en un cambio pequeño con el arreglo ya definido, el agente hace E3 y E4 de corrido con un solo OK sobre un acuerdo escrito, y entrega un PR. El detalle está en `gzsm:cambiar`.
 - Todo agente tiene un registro con nombre, qué lo dispara, qué puede tocar, costo y última revisión. Un agente sin dueño ni lector se apaga.
 
 ## 12. Reglas fijas
 
 1. **Cierre de sesión obligatorio** (§10).
-2. **Git:** el agente no corre comandos de git que escriban en repos personales; los commits los hace una persona. En repos compartidos puede crear ramas y abrir PRs, nunca mergear ni pushear a `main`.
+2. **Git:** el agente commitea en una rama propia y abre PR. Nunca mergea ni pushea a `main`: el merge lo hace una persona. Si el `CLAUDE.md` de un repo es más estricto, manda ese.
 3. **Escritura en producción:** diff aprobado, prueba en seco, verificación de que se apunta a la base correcta, snapshot y verificación independiente.
 4. **En Construir y Cambiar, nada se cierra sin correr en producción** con datos reales y sin la validación del usuario.
 5. **El output crudo es la única fuente de verdad**, nunca el resumen de un agente.
@@ -231,7 +232,7 @@ Si además del repo se usa una base de notas personal (por ejemplo, un vault de 
 Tres enganches con las skills de Matt Pocock, escritos en el `CLAUDE.md` de cada repo para que una actualización de las skills no los pise:
 
 1. **La spec lleva "Comportamiento no deseado"** en EARS: "SI [situación no deseada], ENTONCES el sistema [respuesta]".
-2. **`/implement` no commitea.** Termina mostrando el diff y el mensaje de commit propuesto.
+2. **`/implement` commitea en la rama de trabajo**, nunca en la principal. Si en el repo los commits los hace una persona, termina mostrando el diff y el mensaje propuesto.
 3. **Los ADRs van donde el repo ya los tiene.** En repos nuevos, `docs/adr/0001-slug.md`.
 
 ## 13. Cómo cambia la metodología

@@ -2,6 +2,13 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Versionado [SemVer](https://semver.org/lang/es/).
 
+## [1.4.0] - 2026-12-31
+### Agregado
+- `cambiar`: la tanda (`references/tanda.md`), para hacer de corrido un cambio pequeño con el arreglo ya definido. Un acuerdo de seis líneas, un solo OK, revisor aparte y un PR. Se probó en dos cambios pequeños de un mismo repo.
+
+### Cambiado
+- Regla de git: el agente commitea en una rama propia y abre PR también en repos personales. El merge y la rama principal siguen siendo de una persona, y un repo puede ser más estricto en su `CLAUDE.md`. Antes, en repos personales el agente no escribía en git. Cambia en la metodología, `cambiar`, `sesion-proyecto` y el bloque de `CLAUDE.md` de `construir`.
+
 ## [1.3.0] - 2026-12-31
 ### Agregado
 - Skill `seguridad`: lista de base y seguridad de 204 ítems con ID, en bloques generales y por tipo de proyecto (web, API, móvil, escritorio, automatización, IA, cobros, repo público). Define tres niveles de riesgo, dice quién comprueba cada ítem, revisa en solo lectura y entrega los hallazgos por urgencia. Acepta excepciones con motivo y fecha.
@@ -56,6 +63,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). V
 ### Agregado
 - Primera versión pública: skills `gzsm` y `sesion-proyecto`, marketplace y metodología de referencia.
 
+[1.4.0]: https://github.com/giuliano-z/gzsm/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/giuliano-z/gzsm/compare/77aad61...v1.3.0
 [1.2.0]: https://github.com/giuliano-z/gzsm/compare/5bd3fe6...77aad61
 [1.1.0]: https://github.com/giuliano-z/gzsm/compare/v1.0.0...5bd3fe6

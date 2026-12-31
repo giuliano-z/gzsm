@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-MIT-blue.svg" alt="Licencia MIT"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/versi%C3%B3n-1.3.0-informational.svg" alt="Versión 1.3.0"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/versi%C3%B3n-1.4.0-informational.svg" alt="Versión 1.4.0"></a>
   <a href="https://github.com/giuliano-z/gzsm/actions/workflows/validar.yml"><img src="https://github.com/giuliano-z/gzsm/actions/workflows/validar.yml/badge.svg" alt="Validación de skills"></a>
   <img src="https://img.shields.io/badge/Claude-plugin-d97757.svg" alt="Plugin de Claude">
 </p>
@@ -70,7 +70,7 @@ En Claude Code, las skills de un plugin llevan el prefijo del plugin (`/mattpoco
 | Skill | Qué hace | Estado |
 |---|---|---|
 | `gzsm` | Puerta de entrada: corre el selector y deriva al módulo | Estable |
-| `sesion-proyecto` | "Abrí X" lee `estado.md`, issues y commits; "cerrá la sesión" actualiza `estado.md`. Nunca commitea | Estable |
+| `sesion-proyecto` | "Abrí X" lee `estado.md`, issues y commits; "cerrá la sesión" actualiza `estado.md`. Nunca commitea en la rama principal | Estable |
 | `cambiar` | Modificar un sistema vivo: funcionalidad, adaptación, preventivo y bugs, con análisis de impacto y validación con el usuario | Estable |
 | `operar` | Rutinas, incidentes (P1–P4, cinco porqués, postmortem sin culpas), escritura segura en producción, adopción y baja | Estable |
 | `construir` | Sistema nuevo: constitución, specs EARS numeradas, runbook antes de producción | Estable |
@@ -135,7 +135,7 @@ Sumar el bloque de [`claude-md.md`](plugins/gzsm/skills/construir/assets/claude-
 | [Evals](plugins/gzsm/skills/con-ia/assets/evals.md) · [Registro de agentes](plugins/gzsm/skills/con-ia/assets/registro-agentes.md) | Con IA |
 | [`estado.md`](plugins/gzsm/skills/sesion-proyecto/assets/estado-template.md) | Todos |
 
-También incluye doce [reglas de ritmo para trabajar con un agente sobre un sistema en producción](plugins/gzsm/skills/cambiar/references/reglas-de-ritmo.md), un [checklist de deploy](plugins/gzsm/skills/cambiar/references/checklist-deploy.md) y el [protocolo de escritura en producción](plugins/gzsm/skills/operar/references/escritura-produccion.md). La metodología completa está en [`metodologia.md`](plugins/gzsm/skills/gzsm/references/metodologia.md).
+También incluye doce [reglas de ritmo para trabajar con un agente sobre un sistema en producción](plugins/gzsm/skills/cambiar/references/reglas-de-ritmo.md), la [tanda](plugins/gzsm/skills/cambiar/references/tanda.md) para hacer un cambio pequeño de corrido, un [checklist de deploy](plugins/gzsm/skills/cambiar/references/checklist-deploy.md) y el [protocolo de escritura en producción](plugins/gzsm/skills/operar/references/escritura-produccion.md). La metodología completa está en [`metodologia.md`](plugins/gzsm/skills/gzsm/references/metodologia.md).
 
 ## Guardas automáticas
 
